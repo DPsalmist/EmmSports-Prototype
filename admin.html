@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin - EmmSports Store</title>
+  <meta name="author" content="Emmauel, EmmaSports Store">
+  <meta name="description" content="Affordable and quality sports collection. Nation-wide delivery. Top customer service. Football jerseys, basketball jerseys, athletes">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+      <div class="wrap container">
+        <div class="brand">EmmSports Store</div>
+        <button class="nav-toggle" id="nav-toggle">☰</button>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="admin.html">Admin</a>
+          <a href="cart.html">Cart</a>
+          <a  href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+  <main class="container">
+    <!-- <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px"> -->
+      <div class="admin-grid">
+      <div class="card">
+        <h4>Add Product</h4> <hr>
+        <form id="admin-add">
+          <label>Product name</label><input name="name" class="input" required>
+          <label>Category</label><input name="category" class="input" required>
+          <label>Price</label><input name="price" type="number" step="0.01" class="input" required>
+          <label>Stock</label><input name="stock" type="number" class="input" required>
+          <label>Image filename (in assets/)</label><input name="img" class="input" placeholder="jersey.jpg">
+          <div style="margin-top:8px"><button class="btn" type="submit">Add</button></div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h4>Products</h4>
+        <div id="admin-list"></div>
+      </div>
+    </div>
+
+     <div class="footer">EmmSports Store Prototype — UI only (no server)</div>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
